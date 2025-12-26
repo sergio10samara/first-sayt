@@ -1,0 +1,33 @@
+body {
+    font-family: Inter; /* Семейство шрифтов */
+    font-size: 11px; /* Размер основного шрифта в <p></p>  */
+    background-color: #23346e; /* Цвет фона веб-страницы */
+    color: #FFFFFF; /* Цвет основного текста */ 
+}
+h1 {
+    color: #FFFFFF; /* Цвет заголовка */
+    font-size: 36px; /* Размер шрифта в пунктах */
+    font-family: Inter; /* Семейство шрифтов */
+}
+h1 {
+  animation: color-change 3s infinite;
+}
+
+@keyframes color-change {
+  0%   { color: white; }
+  50%  { color: red; }
+  100% { color: white; }
+}
+
+
+body {
+    animation:  background-change 7s infinite;
+}
+
+@keyframes background-change {
+  0%   { background-color: rgb(84, 40, 79); }
+  25%  { background-color: rgb(129, 37, 131); }
+  50% { background-color: rgb(175, 36, 175);} 
+  75% { background-color: rgb(129, 37, 131); }
+  100% { background-color: rgb(84, 40, 79); }
+}
